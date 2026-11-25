@@ -1,3 +1,10 @@
 - Media queries in css
 - Positions => relative, fixed, absolute, sticky, etc.
 - classlist toggle
+
+
+- Hero => first section seen upon landing on a website page
+- call to action => cta => buttons that user clicks to perform some actions
+
+- vh => viewport height
+- vw => viewport widht

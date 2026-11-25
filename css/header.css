@@ -1,18 +1,7 @@
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  color: white;
-}
-
-body {
-  background-color: purple;
-}
-
-
 header {
   position: fixed;
+  top: 0;
+  height: 80px;
   background-color: purple;
   width: 100%;
   display: flex;
@@ -36,7 +25,6 @@ header {
   color: darkorange;
 }
 
-
 .middle-section ul {
   display: flex;
   gap: 16px;
@@ -51,23 +39,22 @@ header {
   text-decoration: underline;
 }
 
-
 .hamburger-menu {
-    font-size: 25px;
-    margin-right: 15px;
+  font-size: 25px;
+  margin-right: 15px;
 }
 
- /* small screen  */
+/* small screen  */
 @media (max-width: 768px) {
-  .middle-section, .profile {
+  .middle-section,
+  .profile {
     display: none;
   }
 }
-
 
 /* large screens */
 @media (min-width: 768px) {
   .hamburger-menu {
     display: none;
-}
+  }
 }
