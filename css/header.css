@@ -42,6 +42,7 @@ header {
 .hamburger-menu {
   font-size: 25px;
   margin-right: 15px;
+  cursor: pointer;
 }
 
 /* small screen  */

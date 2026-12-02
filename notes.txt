@@ -1,10 +1,18 @@
-- Media queries in css
-- Positions => relative, fixed, absolute, sticky, etc.
-- classlist toggle
+- Generating html
+- alt in images helps in search engine optimization (SEO)
+- display - grid, flex etc.
+
+- hard-coding data in lines of html is innefficient. Alternatively, we can generate html automatically
+- Generating html
+- backticks (above TAB button)
+
+- array nethods (map, filter, sort, and others)
+
+- arrow functions
+- callback functions
 
 
-- Hero => first section seen upon landing on a website page
-- call to action => cta => buttons that user clicks to perform some actions
 
-- vh => viewport height
-- vw => viewport widht
+ASSIGNMENT
+- Add a photo for each creator
+- Genearate creators for each other category
